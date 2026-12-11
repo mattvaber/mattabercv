@@ -1,12 +1,334 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <title>Matt Aber</title>
-        <meta name="viewport" content="width=device-width,initial-scale=1" />
-        <meta name="description" content="Matt Aber developer website" />
-        <link rel="icon" href="favicon.png" />
-    </head>
-    <body>
-    </body>
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Matt Aber</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Matt Aber developer website" />
+    <link rel="icon" href="favicon.png" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <style>
+        :root {
+            --pico-spacing: 5px;
+            --pico-block-spacing-vertical: 5px;
+            --pico-nav-element-spacing-vertical: 5px;
+            --pico-typography-spacing-vertical: 5px;
+        }
+
+        * {
+            font-family: monospace;
+        }
+
+        .flex {
+            display: flex;
+            padding: 5px;
+            flex-wrap: wrap;
+        }
+
+        .flex>* {
+            flex-grow: 1;
+            margin: 5px;
+        }
+
+        html {
+            background: tan;
+        }
+
+        body {
+            background: white;
+        }
+
+        body>header {
+            background: tan;
+            box-shadow: 0px 5px 10px lightgrey;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <ul>
+                <li>
+                    <hgroup>
+                        <h1>Matt Aber</h1>
+                        Brooklyn, NY
+                    </hgroup>
+                </li>
+            </ul>
+            <ul>
+                <li>
+                    <a href="mailto:mattvaber@gmail.com">Email</a>
+                </li>
+                <li>
+                    <a href="https://mattaber.cv">Website</a>
+                </li>
+                <li>
+                    GitHub
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Education</h2>
+            <article>B.S. Computer Science from Binghamton University, SUNY, 2023</article>
+        </div>
+
+        <div class="container">
+            <h2>Professional Experience</h2>
+            <article>
+                <header>
+                    <hgroup>
+                        <h3>KDAB (USA), LLC</h3>
+                        <p>2023 - present</p>
+                    </hgroup>
+
+                    <div>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>Binghamton, NY</td>
+                                    <td>2023</td>
+                                </tr>
+                                <tr>
+                                    <td>Remote</td>
+                                    <td>2023 - present</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </header>
+                <p>Hired fulltime after a three-month internship.</p>
+                <p>My main daily responsibilities include:</p>
+                <ul>
+                    <li>Professional backend and user interface software development with Qt5 and Qt6 for both desktop
+                        (Windows
+                        and
+                        Linux) and embedded (Linux and QNX) platforms.
+                    <li>Qt and generic development in C++17, C++20, C++23, QML (JavaScript), and Rust.</li>
+                    <li>
+                        Daily extensive use of Linux terminal environment: bash, GNU tooling, cmake, git (command-line)
+                        and
+                        several
+                        open-source tools.</li>
+                    <li>
+                        Code review of other developers' merge/pull requests, and CI/CD with multiple platforms (gerrit
+                        with
+                        buildbot, Jira, GitHub, forgejo, Azure DevOps)</li>
+                    <li>
+                        Adapting to new languages, frameworks, operating systems, workflows, and time zones from
+                        customer to
+                        customer.
+                    </li>
+                </ul>
+                <p>Experiences, skills, and knowledge I gained in this role include:</p>
+                <ul>
+                    <li>Use of C libraries in modern C++ codebases idiomatically; examples include Glib, openssl, and
+                        wincrypt
+                        (WIN32).</li>
+                    <li>
+                        SSL Socket programming, complex PKI architecture, and deep knowledge of IRC protocol.</li>
+                    <li>
+                        Experience with podman and Docker</li>
+                    <li>
+                        Postgresql, sqlite.</li>
+                    <li>
+                        Contribution to multiple open-source projects of differing sizes.</li>
+                    <li>
+                        Knowledge of local/self-hosted LLM setups alongside use of AI-driven SDLC and code-review
+                        workflows.
+                    </li>
+                </ul>
+                <p>Additional responsibilities I've had include:</p>
+                <ul>
+                    <li>Customer-facing project management.</li>
+                    <li>
+                        Technical writing for marketing material, public speaking, manning booths at trade shows,
+                        conferences,
+                        and
+                        recruitment events.</li>
+                    <li>
+                        Understanding legal documents and working through negotiations
+                    </li>
+                </ul>
+            </article>
+        </div>
+
+        <div class="container">
+            <h2>Skills</h2>
+            <!-- <div class="flex"> -->
+            <article>
+                <h3>Languages</h3>
+                <div class="flex">
+                    <article>
+                        <h4 data-tooltip="Near daily use, 3+ years shipping production code">
+                            Highly Experienced
+                        </h4>
+                        <div class="flex">
+                            <article>C++ (17 / 20 / 23)</article>
+                            <article>QML (Qt domain-specific declarative UI language)</article>
+                        </div>
+                    </article>
+                    <article>
+                        <h4 data-tooltip="Used extensively in R&D but haven't shipped production code">
+                            Experienced
+                        </h4>
+                        <div class="flex">
+                            <article>Rust</article>
+                        </div>
+                    </article>
+                    <article>
+                        <h4
+                            data-tooltip="Have some experience, vaguely ordered by level of competence, use in production code, and so on">
+                            Competent
+                        </h4>
+                        <div class="flex">
+                            <article>C</article>
+                            <article>Python</article>
+                            <article>Bash</article>
+                            <article>JavaScript</article>
+                            <article>TypeScript</article>
+                            <article>HTML</article>
+                            <article>CSS</article>
+                            <article>Java</article>
+                            <article>Powershell</article>
+                            <article>Lua</article>
+                            <article>Go</article>
+                        </div>
+                    </article>
+                </div>
+                <article>
+                    <h3>
+                        Libraries & Frameworks</h3>
+                    <div class="flex">
+                        <article>Qt</article>
+                        <article>Slint</article>
+                        <article>Yocto</article>
+                        <article>openssl</article>
+                        <article>FastDDS</article>
+                        <article>GTest</article>
+                        <article>Catch2</article>
+                        <article>tokio</article>
+                        <article>wasmtime</article>
+                        <article>Tauri</article>
+                        <article>Leptos</article>
+                    </div>
+                </article>
+                <article>
+                    <h3>Operating Systems, RTOS, Platforms</h3>
+                    <article>
+                        <h4>Linux</h4>
+                        <div class="grid">
+                            <article>Daily driver, command-line driven.</article>
+                            <article>Yocto development.</article>
+                        </div>
+                    </article>
+                    <article>
+                        <h4>Windows</h4>
+                        <div class="flex">
+                            <article>Targeted for certain projects, in production.</article>
+                            <article>WIN32 API, wincrypt, schannel</article>
+                        </div>
+                    </article>
+                    <article>
+                        <h4>RTOS</h4>
+                        <div class="flex">
+                            <article>QNX (production)</article>
+                            <article>FreeRTOS (non-production)</article>
+                        </div>
+                    </article>
+                    <article>
+                        <h4>WebAssembly</h4>
+                        <div class="flex">
+                            <article>emscripten</article>
+                            <article>wasm32-unknown-unknown ("raw" wasm, C ABI)</article>
+                            <article>wasip2, component model</article>
+                            <article>wasi-sdk</article>
+                            <article>Bytecode Alliance tooling, wasmtime embedder API</article>
+                        </div>
+                    </article>
+                </article>
+                <article>
+                    <h3>Tooling</h3>
+                    <div class="flex">
+                        <article>GNU coreutils</article>
+                        <article>git</article>
+                        <article>cmake</article>
+                        <article>ninja</article>
+                        <article>valgrind</article>
+                        <article>gdb</article>
+                        <article>GNU compiler collection</article>
+                        <article>LLVM / clang</article>
+                        <article>cargo</article>
+                        <article>MSVC</article>
+                    </div>
+                </article>
+                <article>
+                    <h3>Specific Programming Topics and Concepts</h3>
+                    <div class="flex">
+                        <article>Systems programming conventions</article>
+                        <article>SSL Socket programming</article>
+                        <article>Instant messaging protocols</article>
+                        <article>Private key infrastructure</article>
+                        <article>Integration of C libraries in modern C++ codebases</article>
+                        <article>Supporting WebAssembly as a compilation target in large codebases</article>
+                    </div>
+                </article>
+                <article>
+                    <h3>AI</h3>
+                    <div class="flex">
+                        <article>
+                            <h4>Experience</h4>
+                            <div class="flex">
+                                <article>Development</article>
+                                <article>Design</article>
+                                <article>Code review</article>
+                                <article>SDLC</article>
+                                <article>Agentic engineering (orchestrator managing agent fleets)</article>
+                            </div>
+                        </article>
+                        <article>
+                            <h4>Harnesses</h4>
+                            <div class="flex">
+                                <article>Pi</article>
+                                <article>Opencode</article>
+                                <article>VSCode</article>
+                            </div>
+                        </article>
+                        <article>
+                            <h4>Self-hosted Inference Engines</h4>
+                            <div class="flex">
+                                <article>llama / llama.cpp</article>
+                                <article>FreeToken</article>
+                                <article>strata</article>
+                            </div>
+                        </article>
+                        <article>
+                            <h4>MCP</h4>
+                            <div class="flex">
+                                <article>used FastMCP to make a simple MCP server from an OpenAPI spec</article>
+                            </div>
+                        </article>
+                    </div>
+                </article>
+                <article>
+                    <h3>Soft Skills & Management</h3>
+                    <div class="flex">
+                        <article>public speaking and presentation</article>
+                        <article>tabling at conferences / trade shows / recruiting events</article>
+                        <article>customer-facing meetings and email communication</article>
+                        <article>project management for small teams on production codebases</article>
+                        <article>contract negotiation</article>
+                    </div>
+                </article>
+            </article>
+            <!-- </div> -->
+        </div>
+    </main>
+    <footer></footer>
+</body>
+
 </html>
